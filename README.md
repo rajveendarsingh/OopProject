@@ -1,2 +1,2 @@
 # OopProject
-Welcome to our Lost and Found System in Java, a collaborative project by Rajveendar Singh , Yasir Murtaza , Varun Vinod , Mazhar Ali and Arhan Dharolia. 
+Sports Department Equipment Management System built with Object-Oriented Programming (OOP) to track student ID cards, sports inventory, borrow timestamps, return times, and borrowing history.
